@@ -58,17 +58,17 @@
       software.tools
       software.btop
       software.torrent
-      software.social1
+      # software.social
       software.image
       software.media
       #    software.gaming
-      software.ai
+      # software.ai
       software.git
       software.mullvad
       #software.re
-      software.obs
+      # software.obs
       software.office
-      software.file.thunar
+      software.file.luciole
       software.crypto
       system.fido2
       # software.vpn
