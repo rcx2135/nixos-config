@@ -46,11 +46,38 @@
         services.hardware.openrgb.enable = true;
         boot.kernelModules = [ "ntsync" ];
 
+        boot.kernel.sysctl = {
+          "fs.file-max" = 524288;
+        };
+
+        zramSwap = {
+          enable = true;
+          memoryMax = 32 * 1024 * 1024 * 1024;
+        };
+
       };
 
     includes = with den.aspects; [
       den.default
       system.kernel
+      nixos
+
+      Repository
+      navigation
+
+      Code
+      Issues
+      Pull
+      requests
+      Actions
+      Projects
+      Wiki
+      Security
+      and
+      quality
+      Insights
+      Settings
+
       system.swap
       system.tmp
       system.graphics.nvidia
@@ -59,6 +86,35 @@
       system.flatpak
       system.compatibility
       system.python
+      Insights
+      Settings
+
+      system.swap
+      system.tmp
+      system.graphics.nvidia
+
+      system.desktop.xdg
+      system.flatpak
+      system.compatibility
+      system.python
+      system.docker
+      system.libvirt
+      # system.desktop.xfce
+      # system.desktop.themes.darkcold-xfce
+      system.desktop.themes.red-sway
+      software.browsers
+      software.editors
+      software.tools
+      software.btop
+      software.torrent
+      software.social
+      software.image
+      software.media
+      software.gaming
+      software.ai
+      software.git
+      software.mullvad
+      software.re
       system.docker
       system.libvirt
       # system.desktop.xfce
