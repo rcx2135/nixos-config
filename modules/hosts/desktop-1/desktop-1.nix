@@ -61,18 +61,7 @@
       den.default
       system.kernel
 
-      system.swap
-      system.tmp
-      system.graphics.nvidia
 
-      system.desktop.xdg
-      system.flatpak
-      system.compatibility
-      system.python
-      Insights
-      Settings
-
-      system.swap
       system.tmp
       system.graphics.nvidia
 

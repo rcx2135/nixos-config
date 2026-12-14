@@ -69,7 +69,6 @@
       software.crypto
       system.fido2
       services.syncthing
-      software.vpn
       software.cad
 
     ];
