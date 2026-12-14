@@ -23,6 +23,12 @@
         systemd.sleep.settings.Sleep = {
           HibernateDelaySec = "15m";
         };
+
+        zramSwap = {
+          enable = true;
+          memoryMax = 14 * 1024 * 1024 * 1024;
+        };
+
         services.auto-cpufreq.enable = true;
         services.auto-cpufreq.settings = {
           battery = {
@@ -40,7 +46,6 @@
     includes = with den.aspects; [
       den.default
       system.kernel
-      # system.swap
       system.tmp
       system.graphics.amd
 
