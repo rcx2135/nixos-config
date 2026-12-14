@@ -60,23 +60,6 @@
     includes = with den.aspects; [
       den.default
       system.kernel
-      nixos
-
-      Repository
-      navigation
-
-      Code
-      Issues
-      Pull
-      requests
-      Actions
-      Projects
-      Wiki
-      Security
-      and
-      quality
-      Insights
-      Settings
 
       system.swap
       system.tmp
