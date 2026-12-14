@@ -7,7 +7,7 @@
   den.aspects.laptop-1 = {
 
     nixos =
-      {  ... }:
+      { ... }:
       {
         imports = [ ./_hardware.nix ];
         programs.sway.extraSessionCommands = ''
@@ -40,7 +40,7 @@
     includes = with den.aspects; [
       den.default
       system.kernel
-      system.swap
+      # system.swap
       system.tmp
       system.graphics.amd
 
@@ -50,30 +50,27 @@
       system.python
       system.docker
 
-      # system.desktop.xfce
-      # system.desktop.themes.darkcold-xfce
       system.desktop.themes.red-sway
       software.browsers
       software.editors
       software.tools
       software.btop
       software.torrent
-      # software.social
+      software.social
       software.image
       software.media
-      #    software.gaming
-      # software.ai
+
+      software.ai
       software.git
       software.mullvad
-      #software.re
-      # software.obs
+
       software.office
       software.file.luciole
       software.crypto
       system.fido2
-      # software.vpn
-      #     software.cad
-      #  system.audio.alc897
+      services.syncthing
+      software.vpn
+      software.cad
 
     ];
 
